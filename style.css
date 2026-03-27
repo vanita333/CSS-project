@@ -1,0 +1,51 @@
+
+        h1{
+            text-align:center;
+            text-decoration: wavy blue underline;
+            color:red;
+            font-weight: bolder;
+        }
+        #h2{
+            font-weight: bold;
+            font-family: 'Times New Roman';
+        }
+        #h3{
+            font-weight: lighter;
+        }
+        p{
+            color: Green;
+        }
+        button
+        {
+            color: green;
+        }
+        
+        #box
+        {
+            background-color: blue;
+        }
+        .heading
+        {
+            color: red;
+        }
+        #one{
+            font-size: 25px;
+            line-height: 5;
+            text-transform: lowercase;
+        }
+        #three{
+            font-size: 10px;
+        }
+        #outer{
+            font-size: 25px;
+        }
+        #inner{
+            font-size: 10px;
+        }
+        .div{
+            width: 200px;
+            background-color: pink;
+            border-width: 2px;
+            border-style: dashed;
+            
+        }
